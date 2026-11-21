@@ -1,7 +1,7 @@
 ---
 title: "What a Bacterium Did for My PhD"
 date: 2026-11-21T12:00:00+10:00
-draft: true
+draft: false
 tags:
   - chemistry
   - phd
