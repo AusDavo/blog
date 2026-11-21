@@ -34,6 +34,8 @@ I used that one idea on six natural products. Here's how each compares with the 
 | Panepophenanthrin | 10 steps, 22% | 7 steps, 11% |
 | Hexacyclinol | 11 steps, 30% | 8 steps, 15% |
 
+![Two bar charts comparing the shortest earlier route with this work for six natural products. On steps, this work is shorter for all six. On overall yield, this work is higher only for bromoxone, tied for tricholomenyn A, and lower for the other four.](route-comparison.png)
+
 Every route got shorter than the earlier enantioselective ones (for epiepoformin, I tied with an older route that made a 50/50 mix of both hands). Only bromoxone got better on yield, tricholomenyn A tied, and the other four traded some yield for brevity. Harveynone barely moved, but epiepoformin gave up a lot (one step needed three days of heating and cost most of the material). One more wrinkle: the earlier harveynone route made the opposite hand to mine. I think that's worth saying plainly. Shorter and lossier is a real trade, not a win.
 
 Two caveats. The three smaller targets (bromoxone, its acetate and epiepoformin) came out as the mirror images of the natural compounds, because the bacterium only gives you one hand. The thesis argues the natural versions should be reachable too, since the other hand is available for some of the starting diols, but I didn't show it. And the work was done with Martin Banwell's group, with all of the X-ray crystal structures done by Anthony Willis.
@@ -52,11 +54,17 @@ Hexacyclinol was isolated from a cultured fungus (*Panus rudis*) collected from 
 
 In 2006, a chemist published a total synthesis of that proposed structure. The same year, Scott Rychnovsky used computer calculations of NMR spectra to argue that the structure was wrong, and proposed a different one. Then Porco's group made the revised structure, and its spectra matched the natural compound's. A crystal structure of it agreed too.
 
+This is the revised structure, the one that turned out to be right:
+
+![The structure of hexacyclinol as drawn in the thesis: a compact multi-ring cage, with an epoxide (a three-membered ring containing oxygen) at the top right, two ketone groups, a hydroxyl group and a methyl ether.](hexacyclinol-structure.png)
+
 The 2006 synthesis paper was retracted in 2012. The notice said it was due to "lack of sufficient Supporting Information", and that this "prevents validation of the synthetic claims". There were accusations at the time of shoddy work and fabricated data, and I've seen no finding either way from any body. All I can say is that the proposed structure was wrong and the claimed synthesis was never validated.
 
 My thesis describes that paper in a single clause, as "bogus". That's blunter than the journal's own wording, so I've used the journal's wording above.
 
-Meanwhile, the real structure has now been made three times: Porco in 2006 (11 steps), Mehta in 2008 (17 steps), and mine in 2009 (8 steps). We also got a crystal structure of our synthetic material.
+Meanwhile, the real structure has now been made three times: Porco in 2006 (11 steps), Mehta in 2008 (17 steps), and mine in 2009 (8 steps). We also got a crystal structure of our synthetic material. Here's what it looks like, with each atom labelled and the ellipsoids showing how much each one vibrates in the crystal:
+
+![An X-ray crystal structure plot of synthetic hexacyclinol. Carbon atoms are labelled C1 to C27, oxygens O16 to O30, and hydrogens are shown as small unlabelled circles.](hexacyclinol-xray.png)
 
 ## The other half: sea slug chemistry
 
