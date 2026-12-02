@@ -1,0 +1,11 @@
+{{- /* Self-hosted video: {{< video src="/videos/x.mp4" poster="/videos/x.jpg" captions="/videos/x.vtt" >}} */ -}}
+<figure class="video">
+  <video controls preload="metadata" playsinline style="width:100%;height:auto;border-radius:6px"
+    {{- with .Get "poster" }} poster="{{ . | relURL }}"{{ end }}>
+    <source src="{{ .Get "src" | relURL }}" type="video/mp4">
+    {{- with .Get "captions" }}
+    <track kind="captions" src="{{ . | relURL }}" srclang="en" label="English">
+    {{- end }}
+  </video>
+  {{- with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

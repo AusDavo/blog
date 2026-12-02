@@ -1,0 +1,84 @@
+WEBVTT
+
+00:00:00.640 --> 00:00:03.230
+Hi, I'd like to show you
+how I ship with mHub.
+
+00:00:03.320 --> 00:00:08.720
+I play a foreman to a crew of AI
+agents, and I start by picking three
+
+00:00:08.760 --> 00:00:11.830
+to five issues off the day's rankings.
+
+00:00:12.960 --> 00:00:17.650
+Readers dig into each one and a
+critic checks what they've found.
+
+00:00:18.280 --> 00:00:20.920
+Every open question comes back to me.
+
+00:00:20.960 --> 00:00:23.530
+I make the calls before any agent builds.
+
+00:00:24.240 --> 00:00:28.610
+Fable writes the spec with the checks
+written before there's any code.
+
+00:00:29.100 --> 00:00:33.850
+A second Fable checks it and
+gaps go back to the writer.
+
+00:00:34.940 --> 00:00:39.800
+Then I have a team of Sonnet
+agents and they do their building
+
+00:00:39.840 --> 00:00:45.110
+in parallel each with his own worktree
+so they don't trip over each other.
+
+00:00:47.140 --> 00:00:51.110
+Opus reviews every diff against
+the spec and my rulings.
+
+00:00:51.380 --> 00:00:54.470
+If needed findings go
+back to a Sonnet fixer.
+
+00:00:54.720 --> 00:00:57.790
+This can go on for up to
+three rounds if needed,
+
+00:00:58.080 --> 00:01:02.810
+and of the 75 reviewed PRs recently
+46 did go back for some fixing.
+
+00:01:03.280 --> 00:01:07.410
+If something hits a decision nobody's
+made, it stops and comes back to me.
+
+00:01:08.120 --> 00:01:13.520
+These subsequently merged in turn, go
+through CI and checks on staging against
+
+00:01:13.560 --> 00:01:17.950
+a real build and nothing reaches
+production until I say promote.
+
+00:01:19.420 --> 00:01:24.200
+In a real run earlier this month I started
+the ranking at about a little after
+
+00:01:24.240 --> 00:01:29.680
+midday and was promoting shortly after
+three and it was live shortly after
+
+00:01:29.720 --> 00:01:30.720
+that.
+
+00:01:31.240 --> 00:01:35.940
+Nearly a thousand PRs since March. Every
+line of code AI-assisted, every ruling made
+
+00:01:35.980 --> 00:01:38.690
+by a person, and every promote, mine.
