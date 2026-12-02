@@ -39,15 +39,15 @@ The likely causes:
 
 ## What I changed
 
-For the Helles I went through a checklist:
+For the Helles I made these changes:
 
 - Ordered the grain on the shop's fine (BIAB) milling setting, with rice hulls in case the finer crush drained slowly
-- Kept the grain bill to 13.05 kg, so the mash had room to stir
-- Doughed in slowly and stirred hard, then again every 15 minutes
-- Checked the mash temperature in three spots
-- Mashed for 90 minutes and did an iodine test before draining
-- Split the sparge into stages instead of one big rinse
+- Kept the grain bill to 13.05 kg, so the mash wasn't packed to the brim
+- Mashed for 90 minutes instead of 60
+- Split the sparge into three stages instead of one big rinse
 - Boiled for 90 minutes with the lid off (Pilsner malt needs a long boil to drive off DMS)
+
+Two things from the list I didn't do. I skipped the iodine test, and I still relied on the single thermometer mounted in the wall of the kettle. The longer mash probably did the job the iodine test was meant to check for, by giving the starch more time to finish converting. Both are still worth adding, mainly to know *why* a brew went well or badly.
 
 The recipe was sized for 62% efficiency, which assumed the changes would help a fair bit without going overboard.
 
@@ -71,4 +71,4 @@ If it really is 1.060, I've made a Helles of about 6.3% instead of 5.1%. I'm fin
 
 The Schwarzbier is next. This time I'll measure the volume and gravity *before* adding any water and work out the top-up from that (litres × gravity points ÷ target points). Then I'll stir hard and take a second reading. If that lands near the Helles number, I'll start sizing recipes for my real efficiency and buy less grain.
 
-Most of this isn't new. Crush finer, give the mash room, check for conversion, and measure rather than guess. What made the difference for me was writing down the numbers from a bad brew and working backwards to find which stage was losing sugar.
+Most of this isn't new. Crush finer, give the mash room and time, and measure rather than guess. What made the difference for me was writing down the numbers from a bad brew and working backwards to find which stage was losing sugar.
