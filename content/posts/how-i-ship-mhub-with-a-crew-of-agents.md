@@ -7,7 +7,11 @@ tags:
   - claude-code
   - ai-agents
   - software-engineering
-summary: "A 100-second cartoon of the multi-agent workflow I use to build mHub, with excerpts from a real run. Agents write the specs, build, review and fix. I make the rulings and say when it goes to production."
+cover:
+  image: /images/harness-film-cover.jpg
+  alt: Title card of the film, a sign reading /mhub-batch, one foreman, a crew of AI agents, above three cartoon robots labelled Fable, Sonnet and Opus on a factory floor
+  hiddenInSingle: true
+summary: "A 100-second cartoon of the multi-agent workflow I use to build mHub, with excerpts from a real run. Agents write the specs, build, review and fix. A person makes every ruling, and I say when it goes to production."
 ---
 
 {{< video src="/videos/harness-film.mp4" poster="/videos/harness-film-poster.jpg" captions="/videos/harness-film.vtt" >}}
