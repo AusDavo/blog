@@ -8,10 +8,10 @@ tags:
   - kokoro
   - podcasts
 cover:
-  image: pipeline.png
-  alt: Pipeline diagram. Newsletter web pages are scraped on the desktop, narrated by Kokoro and encoded with ffmpeg on the home server, then played in a podcast app over Tailscale
+  image: mowing.jpg
+  alt: A young boy grinning as he pushes a green petrol mower across the backyard lawn, with a trampoline behind him
+  caption: Yesterday's mow, with help.
   relative: true
-  hiddenInSingle: true
 summary: I wanted to catch up on a year of ClearAI's newsletter and had a lawn to mow, so I turned it into a private podcast feed with Kokoro text-to-speech on my home server.
 ---
 
@@ -22,6 +22,8 @@ My first move was to add it to FreshRSS, which I host myself, and read it over b
 Then the lawn needed mowing. It's been hot, humid and on-and-off rainy in Queensland, so I'm mowing almost every week, and I was due before the chickens disappeared into the grass. The kids were playing nicely, so I headed out. When I mow I wear in-ear earbuds, which protect my hearing, and I listen to a podcast while I'm at it. Usually that's Darknet Diaries, but I'd run out of episodes. I had a backlog of ClearAI articles and nothing to listen to. If they were a podcast, I'd listen to them.
 
 So I made them one. It worked well. Kokoro's voice is clear and easy to follow, and I've caught up on nearly a year of Analogue that way.
+
+{{< figure src="antennapod.jpg" alt="AntennaPod showing the Analogue by ClearAI (audio) feed with episodes from 30 September to 9 December, each 12 to 16 minutes long" width="360" align="center" >}}
 
 I built it in one session with Claude Code and mostly took the defaults (one voice, plain MP3s, a hand-written feed). You could pick a different voice or change any of it. Here's how it fits together.
 
