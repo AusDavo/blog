@@ -10,7 +10,7 @@ tags:
 cover:
   image: mowing.jpg
   alt: A young boy grinning as he pushes a green petrol mower across the backyard lawn, with a trampoline behind him
-  caption: Yesterday's mow, with help.
+  caption: One of my young fellas, having a turn before I took over.
   relative: true
 summary: I wanted to catch up on a year of ClearAI's newsletter and had a lawn to mow, so I turned it into a private podcast feed with Kokoro text-to-speech on my home server.
 ---
@@ -19,7 +19,7 @@ I'm interested in what ClearAI are doing, and I wanted to catch up on the articl
 
 My first move was to add it to FreshRSS, which I host myself, and read it over breakfast in the Read You app on my phone. But there's no RSS feed. On beehiiv, RSS is something the publisher opts into, and they haven't. That's their call, and fair enough.
 
-Then the lawn needed mowing. It's been hot, humid and on-and-off rainy in Queensland, so I'm mowing almost every week, and I was due before the chickens disappeared into the grass. The kids were playing nicely, so I headed out. When I mow I wear in-ear earbuds, which protect my hearing, and I listen to a podcast while I'm at it. Usually that's Darknet Diaries, but I'd run out of episodes. I had a backlog of ClearAI articles and nothing to listen to. If they were a podcast, I'd listen to them.
+Then the lawn needed mowing. It's been hot, humid and on-and-off rainy in Queensland, so I'm mowing almost every week, and I was due before the chickens disappeared into the grass. The kids were playing nicely, so I headed out. (One of my young fellas wanted a go at pushing the mower, which is the photo up top. I did the rest.) When I mow I wear in-ear earbuds, which protect my hearing, and I listen to a podcast while I'm at it. Usually that's Darknet Diaries, but I'd run out of episodes. I had a backlog of ClearAI articles and nothing to listen to. If they were a podcast, I'd listen to them.
 
 So I made them one. It worked well. Kokoro's voice is clear and easy to follow, and I've caught up on nearly a year of Analogue that way.
 
